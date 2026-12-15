@@ -1,0 +1,138 @@
+/* General */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f4f8f3;
+  color: #223322;
+}
+
+h2,
+h3 {
+  color: #2e6b45;
+}
+
+img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+figure {
+  margin: 0;
+  text-align: center;
+}
+
+
+/* Header Section */
+header {
+  text-align: center;
+  padding: 30px 15px;
+  background: #2e6b45;
+  color: white;
+}
+
+header h1,
+header h2,
+header p {
+  margin: 5px;
+}
+
+header h2 {
+  color: #ffd966;
+}
+
+
+/* Navigation Section */
+nav {
+  position: sticky;
+  top: 0;
+  text-align: center;
+  background: #1f4a30;
+  padding: 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffd966;
+}
+
+
+/* Main Section */
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 15px;
+}
+
+main > section {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  scroll-margin-top: 60px;
+}
+
+
+/* Home Section */
+#home img {
+  height: 280px;
+  object-fit: cover;
+}
+
+
+/* Gallery Section */
+.photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 15px;
+}
+
+.photos figure {
+  overflow: hidden;
+}
+
+.photos img {
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.photos img:hover {
+  transform: scale(1.08);
+}
+
+
+/* Contact Section */
+input,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  font: inherit;
+}
+
+button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  background: #2e6b45;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1f4a30;
+}
