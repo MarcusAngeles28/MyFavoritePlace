@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Favorite Place - Tagaytay</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h2>MyFavoritePlace</h2>
+    <h1>My Favorite Place: Tagaytay</h1>
+    <p>Cool breeze, great food, and a view of Taal</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+
+    <section id="home">
+      <h2>Welcome!</h2>
+      <p>Welcome to my website! Here you will get to know Tagaytay, a city I always enjoy visiting.</p>
+      <figure>
+        <img src="images/featured.jpg" alt="Featured view of Tagaytay">
+        <figcaption>A relaxing view from Tagaytay</figcaption>
+      </figure>
+    </section>
+
+    <section id="about">
+      <h2>About Tagaytay</h2>
+      <article>
+        <h3>Location</h3>
+        <p>Tagaytay is a city in the province of Cavite, south of Metro Manila. It sits on a high ridge that overlooks Taal Lake and Taal Volcano, so the weather is cooler than in the lowlands.</p>
+      </article>
+      <article>
+        <h3>History</h3>
+        <p>Tagaytay officially became a city in 1938. During World War II, American paratroopers landed on Tagaytay Ridge in 1945. Today it is one of the most popular places to visit near Manila.</p>
+      </article>
+      <article>
+        <h3>Why I Like It</h3>
+        <p>I like Tagaytay because it is a good place to relax. The air is fresh, the view is beautiful, and eating hot bulalo in the cold weather is always a great experience.</p>
+      </article>
+    </section>
+
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <section class="photos">
+        <figure><img src="images/place1.jpg" alt="Taal Volcano"><figcaption>Taal Volcano</figcaption></figure>
+        <figure><img src="images/place2.jpg" alt="Picnic Grove"><figcaption>Picnic Grove</figcaption></figure>
+        <figure><img src="images/place3.jpg" alt="People's Park in the Sky"><figcaption>People's Park in the Sky</figcaption></figure>
+        <figure><img src="images/place4.jpg" alt="Sky Ranch"><figcaption>Sky Ranch</figcaption></figure>
+        <figure><img src="images/place5.jpg" alt="Bulalo"><figcaption>Hot Bulalo</figcaption></figure>
+        <figure><img src="images/place6.jpg" alt="Tagaytay Ridge"><figcaption>Tagaytay Ridge</figcaption></figure>
+      </section>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+
+  </main>
+
+</body>
+</html>
