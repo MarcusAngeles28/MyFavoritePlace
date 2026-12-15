@@ -136,3 +136,12 @@ button {
 button:hover {
   background: #1f4a30;
 }
+
+
+/* Footer Section */
+footer {
+  text-align: center;
+  background: #1f4a30;
+  color: white;
+  padding: 15px;
+}
